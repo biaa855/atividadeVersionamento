@@ -1,1 +1,2 @@
 git status : minha branch principal e o status dos meus commist
+bb7c040 (HEAD -> master) feat cria: arquivo README inicialEvidência
