@@ -1,4 +1,6 @@
 git status : minha branch principal e o status dos meus commist
 bb7c040 (HEAD -> master) feat cria: arquivo README inicialEvidência
 O que o comando git diff mostra? serve para diferenciar do ultimo commit criado
+Qual a diferença entre os dois comandos? git  log é mais função detalhada e git log --oneline  é mais resumida
 
+O que esse comando apresenta? ele mostra tudo que foi feito detalhadamente

@@ -1,0 +1,5 @@
+eu eprendi a diferença entre o git log e o git log --oneline, que um e mais resumido e o outro mais detalhado
+git init inicializa meu respositorio: e o que eu coloco primeiro
+git config --global user.name , define o nome do usuario
+git config --global user.email,define o email do usuario
+nao se usa simbolo e nem acentos e nem numero
